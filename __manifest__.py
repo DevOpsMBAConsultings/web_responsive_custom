@@ -5,7 +5,7 @@
     'name': 'Web Responsive Customization (MBA Consultings)',
     'summary': 'Custom extension for Web Responsive theme settings',
     'description': 'Developed by MBA Consultings',
-    'version': '19.0.1.0.0',
+    'version': '18.0.1.0.0',
     'category': 'Web',
     'author': 'MBA Consultings, Brooks Gonzalez',
     'website': 'https://mbaconsultings.com',
